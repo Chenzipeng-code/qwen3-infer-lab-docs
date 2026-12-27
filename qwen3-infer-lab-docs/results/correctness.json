@@ -1,0 +1,80 @@
+{
+  "model": "E:\\trae\\计体项目\\_models\\Qwen3-0.6B",
+  "torch": "2.9.0+cu126",
+  "vs_huggingface": [
+    {
+      "prompt": "计算机体系结构课程项目：把一个真实负载转化为架构",
+      "tokens": 18,
+      "max_abs_diff": 0.17578125,
+      "mean_abs_diff": 0.028954628854990005,
+      "top1_match": true,
+      "top5_overlap": 1.0
+    },
+    {
+      "prompt": "Qwen3 是阿里通义千问开源的小规模语言模型系",
+      "tokens": 16,
+      "max_abs_diff": 0.1875,
+      "mean_abs_diff": 0.027018681168556213,
+      "top1_match": true,
+      "top5_overlap": 0.8
+    },
+    {
+      "prompt": "def fib(n):\n    return n",
+      "tokens": 26,
+      "max_abs_diff": 0.28125,
+      "mean_abs_diff": 0.04920753836631775,
+      "top1_match": true,
+      "top5_overlap": 1.0
+    },
+    {
+      "prompt": "The key idea of roofline",
+      "tokens": 8,
+      "max_abs_diff": 0.23828125,
+      "mean_abs_diff": 0.040808603167533875,
+      "top1_match": true,
+      "top5_overlap": 1.0
+    }
+  ],
+  "kv_cache_equivalence": {
+    "dtype": "float32/cpu",
+    "max_abs_diff_per_step": [
+      0.0,
+      1.2874603271484375e-05,
+      1.0013580322265625e-05,
+      1.1444091796875e-05,
+      1.5974044799804688e-05,
+      1.4781951904296875e-05,
+      1.6689300537109375e-05,
+      1.9311904907226562e-05
+    ],
+    "max_abs_diff": 1.9311904907226562e-05
+  },
+  "int8_weight_only": {
+    "layers_checked": 196,
+    "mean_rel_l2_err": 0.009232096416799694,
+    "max_rel_l2_err": 0.012016702443361282,
+    "teacher_forced_top1_agreement": 1.0,
+    "teacher_forced_positions": 12,
+    "teacher_forced_mean_max_abs_diff": 0.6572265625,
+    "free_running_top1_agreement": 1.0,
+    "free_running_steps": 12
+  },
+  "cuda_graph_equivalence": {
+    "dtype": "float32/cuda",
+    "max_abs_diff_per_step": [
+      0.0,
+      6.9141387939453125e-06,
+      1.049041748046875e-05,
+      9.179115295410156e-06,
+      9.775161743164062e-06,
+      1.6450881958007812e-05,
+      1.1444091796875e-05,
+      9.298324584960938e-06,
+      9.894371032714844e-06,
+      8.58306884765625e-06,
+      1.4781951904296875e-05
+    ],
+    "max_abs_diff": 1.6450881958007812e-05,
+    "greedy_top1_agreement": 1.0
+  }
+}

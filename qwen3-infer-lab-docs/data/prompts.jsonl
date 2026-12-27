@@ -1,0 +1,5 @@
+{"id": "bench-01", "usage": "bench", "text": "Roofline 模型把程序性能表示为算力上限与带宽上限的折中。在解码阶段，每生成一个 token 都要把全部权重读一遍，因此算术强度很低，性能由内存带宽决定。要提升吞吐，要么减少每个字节承载的计算量，要么让同一批权重服务更多请求。"}
+{"id": "eval-01", "usage": "correctness", "text": "计算机体系结构课程项目：把一个真实负载转化为架构方案并做定量分析。"}
+{"id": "eval-02", "usage": "correctness", "text": "Qwen3 是阿里通义千问开源的小规模语言模型系列。"}
+{"id": "eval-03", "usage": "correctness", "text": "def fib(n):\n    return n if n < 2 else fib(n - 1) + fib(n - 2)\n"}
+{"id": "eval-04", "usage": "correctness", "text": "The key idea of roofline analysis is"}

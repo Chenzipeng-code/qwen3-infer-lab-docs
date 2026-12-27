@@ -1,0 +1,26 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "gpu": {
+    "mem_copy_gbs": 193.75017648882522,
+    "fp16_tflops_4096": 29.511372676015636,
+    "fp16_tflops_8192": 26.201646707368425,
+    "fp32_tflops_4096": 8.82837121562411,
+    "bf16_tflops_8192": 26.124468810264776,
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "cpu_measured": {
+    "threads": 16,
+    "mem_copy_gbs": 29.968679547703807,
+    "fp32_gflops_2048": 645.8403202585313,
+    "int8_gops_2048": 5.315226809606408,
+    "gemv_paths": {
+      "shape": "1024->3072, M=1",
+      "fp32_linear_ms": 0.5101105000358075,
+      "bf16_linear_ms": 0.5466384999454021,
+      "int8_weight_dequant_ms": 1.1237784998957068,
+      "int8_w8a8_int_mm_ms": 1.457042500260286,
+      "int8pack_bf16_ms": 0.5158004997065291
+    }
+  }
+}
